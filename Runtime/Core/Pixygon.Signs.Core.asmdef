@@ -1,0 +1,14 @@
+{
+    "name": "Pixygon.Signs.Core",
+    "rootNamespace": "Pixygon.Signs",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

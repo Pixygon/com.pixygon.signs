@@ -1,0 +1,24 @@
+{
+  "name": "com.pixygon.signs",
+  "version": "0.1.0",
+  "displayName": "Pixygon - Signs",
+  "description": "The nine signs — the celestial nonad. Veilwalkers' Zodiacs ARE Dreadwager's Covenants (one entity, two faces). One shared definition both games read; the Sign enum values match Dreadwager's Covenants so its persisted async-MP data maps 1:1. Engine-portable core + Unity authoring.",
+  "unity": "2023.2",
+  "unityRelease": "14f1",
+  "documentationUrl": "https://www.pixygon.io/dev",
+  "dependencies": {
+    "com.pixygon.idsystem": "0.5.0"
+  },
+  "hideInEditor": false,
+  "keywords": [
+    "Pixygon",
+    "Signs",
+    "Zodiac",
+    "Covenant"
+  ],
+  "author": {
+    "name": "Pixygon",
+    "email": "pixygon@pixygon.io",
+    "url": "https://www.pixygon.io"
+  }
+}
